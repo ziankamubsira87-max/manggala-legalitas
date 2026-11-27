@@ -33,3 +33,17 @@ body{background:#fff}
 .pma-blog{grid-column:span 2}
 .wa-float:focus-visible,.btn:focus-visible,.main-nav a:focus-visible,.menu-toggle:focus-visible{outline:3px solid #d7b875;outline-offset:3px}
 @media(max-width:700px){.pma-panel{padding:28px 23px;display:block}.pma-panel .btn{margin-top:12px}.pma-blog{grid-column:auto}.pma-feature{margin-top:38px}.pma-service{scroll-margin-top:82px}}
+
+/* FINAL BRAND THEME — BLACK NAVY & GOLD */
+:root{--navy:#090d15;--navy2:#111c2b;--gold:#c8a86b;--gold-deep:#a9874f;--ink:#18202d;--muted:#6c7584;--paper:#f5f3ee;--line:#e4dfd3}
+.site-header{background:rgba(9,13,21,.98);border-bottom:1px solid rgba(200,168,107,.22);box-shadow:0 8px 26px rgba(0,0,0,.12)}
+.main-nav a{color:#e5e0d5}.main-nav a:hover,.main-nav a[aria-current=page]{color:#e0c58e}
+.brand-logo{width:205px;height:76px;object-fit:contain;object-position:left center;filter:drop-shadow(0 2px 8px rgba(0,0,0,.18))}.footer .brand-logo{width:230px;height:100px}
+.menu-toggle{color:#e0c58e}.page-hero{background:linear-gradient(120deg,#090d15,#142033);border-bottom:1px solid rgba(200,168,107,.22)}
+.page-hero h1{color:#fff}.page-hero .lead{color:#d0d4dc}.eyebrow,.tag,.num,.service>span{color:#c8a86b}
+.primary{background:#c8a86b;color:#090d15}.primary:hover{background:#e0c58e;color:#090d15}.secondary{border-color:#c8a86b;color:#090d15}
+.hero-panel,.values,.cta-band{background:linear-gradient(135deg,#090d15,#17263a);border:1px solid rgba(200,168,107,.25)}
+.card,.contact-card,.form-card,.testimonial-empty{border-color:#e3dccd;border-radius:8px;box-shadow:0 10px 30px rgba(9,13,21,.055)}
+.card h3,.contact-card h2,.form-card h2{color:#101a2a}.footer{background:#070a10;border-top:1px solid rgba(200,168,107,.25)}
+.wa-float{background:linear-gradient(145deg,#25d366,#0c9f55)}
+@media(max-width:700px){.main-nav{background:#0d1420;border-top:1px solid rgba(200,168,107,.2)}.main-nav a{color:#f3eee5}.brand-logo{width:172px;height:64px}.footer .brand-logo{width:190px;height:86px}}
