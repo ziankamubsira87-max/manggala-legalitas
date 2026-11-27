@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d2c">
+  <meta name="description" content="Manggala Legalitas membantu kebutuhan legalitas dan perizinan usaha di seluruh Indonesia. Konsultasikan NIB, pendirian PT dan CV, SKK, SBU, serta perizinan usaha melalui WhatsApp.">
+  <title>Manggala Legalitas | Konsultan Legalitas & Perizinan Usaha</title>
+  <style>
+    :root{--navy:#090d15;--navy2:#111c2b;--gold:#c8a86b;--gold2:#e0c58e;--ink:#1d2935;--muted:#687584;--paper:#f7f5f0;--white:#fff;--line:#e8e4dc;--shadow:0 18px 55px rgba(16,29,44,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.65}a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .brand-logo{display:block;width:205px;height:72px;object-fit:contain;object-position:left center}.footer .brand-logo{width:225px;height:95px}.topline{background:var(--navy);color:#d9e0e7;font-size:12px;padding:9px 0}.topline .container{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(9,13,21,.98);backdrop-filter:blur(12px);border-bottom:1px solid rgba(200,168,107,.25)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;min-width:230px}.brandmark{width:42px;height:42px;border:1px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:23px;font-weight:bold}.brand strong{display:block;font-size:16px;letter-spacing:1.8px;color:var(--gold2);line-height:1.2}.brand small{font-size:9px;letter-spacing:1.8px;color:#c4ced8}
+    .links{display:flex;align-items:center;gap:27px;font-size:13px;font-weight:650;color:#e3e9ef}.links a:hover{color:#a77c39}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:6px;font-size:13px;font-weight:750;transition:.2s;border:1px solid transparent}.btn-gold{background:var(--gold);color:#101d2c}.btn-gold:hover{background:var(--gold2);transform:translateY(-2px)}.btn-outline{border-color:rgba(255,255,255,.38);color:#fff}.btn-outline:hover{background:#fff;color:var(--navy)}.menu{display:none;background:none;border:0;font-size:25px;color:var(--gold2)}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(112deg,rgba(12,26,41,.98),rgba(20,42,62,.94)),radial-gradient(circle at 82% 35%,#40556b,transparent 36%);color:#fff;padding:100px 0 92px}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(215,183,125,.19);border-radius:50%;right:-115px;top:-170px;box-shadow:0 0 0 48px rgba(215,183,125,.035),0 0 0 100px rgba(215,183,125,.025)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:65px;align-items:center;position:relative;z-index:1}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--gold2);font-size:11px;letter-spacing:2.3px;text-transform:uppercase;font-weight:800}.eyebrow:before{content:"";width:30px;height:1px;background:var(--gold)}h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(42px,5.4vw,68px);line-height:1.08;letter-spacing:-1.6px;margin:22px 0}.hero h1 em{font-style:normal;color:var(--gold2)}.hero p{max-width:590px;color:#d0d8e0;font-size:16px;line-height:1.85;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.hero-note{font-size:11px;color:#aebbc8;margin-top:24px}.hero-card{padding:30px;background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.045));border:1px solid rgba(215,183,125,.34);border-radius:12px;box-shadow:0 25px 65px rgba(0,0,0,.18)}.hero-card .seal{width:54px;height:54px;border:1px solid var(--gold2);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-family:Georgia,serif;font-size:27px;margin-bottom:24px}.hero-card h3{font-family:Georgia,serif;font-weight:500;font-size:27px;line-height:1.25;margin:0 0 12px}.hero-card p{font-size:13px;margin:0;color:#c6d0da}.hero-list{list-style:none;padding:0;margin:23px 0 0}.hero-list li{padding:11px 0;border-top:1px solid rgba(255,255,255,.13);font-size:12px;color:#e2e7ec}.hero-list li:before{content:"✓";color:var(--gold2);margin-right:10px}
+    .trust{background:var(--paper);padding:22px 0}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.trust-item{display:flex;align-items:center;justify-content:center;gap:11px;color:#43505d;font-size:12px;font-weight:700}.trust-icon{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#ebe4d7;color:#9a7339;font-size:15px}
+    section{padding:88px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 45px}.kicker{color:#a47b3d;text-transform:uppercase;letter-spacing:2px;font-size:10px;font-weight:850}.section-head h2{font:500 clamp(32px,4vw,45px)/1.15 Georgia,serif;color:var(--navy);margin:13px 0}.section-head p{color:var(--muted);font-size:14px;margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:27px 25px;border:1px solid var(--line);border-radius:9px;background:#fff;transition:.25s;min-height:218px}.service:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d5bd95}.service-icon{width:43px;height:43px;border-radius:10px;background:#f4efe6;color:#a47b3d;display:grid;place-items:center;font-size:19px;margin-bottom:19px}.service h3{font:500 21px Georgia,serif;color:var(--navy);margin:0 0 9px}.service p{font-size:12px;color:var(--muted);margin:0 0 15px}.more{font-size:11px;font-weight:800;color:#9b743d;letter-spacing:.4px}
+    .process{background:var(--paper)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{padding:25px 20px;background:#fff;border:1px solid var(--line);border-radius:8px}.step-no{font:italic 30px Georgia,serif;color:var(--gold)}.step h3{font-size:14px;color:var(--navy);margin:10px 0 6px}.step p{font-size:12px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}.about-panel{background:var(--navy);color:#fff;border-radius:10px;padding:38px;position:relative;overflow:hidden}.about-panel:after{content:"M";position:absolute;right:5px;bottom:-70px;font:240px Georgia,serif;color:rgba(255,255,255,.045)}.about-panel .kicker{color:var(--gold2)}.about-panel h3{font:500 32px/1.2 Georgia,serif;margin:15px 0}.about-panel p{font-size:13px;color:#c7d0d9}.about-copy h2{font:500 40px/1.15 Georgia,serif;color:var(--navy);margin:12px 0 18px}.about-copy p{font-size:14px;color:var(--muted)}.checks{list-style:none;padding:0;margin:22px 0}.checks li{padding:8px 0;font-size:13px;color:#455361}.checks li:before{content:"✓";color:#a47b3d;font-weight:900;margin-right:12px}
+    .faq{background:var(--paper)}.faq-list{max-width:820px;margin:auto}.faq details{background:#fff;border:1px solid var(--line);border-radius:7px;margin:10px 0;padding:0 20px}.faq summary{cursor:pointer;list-style:none;padding:18px 30px 18px 0;font-size:13px;font-weight:750;color:var(--navy);position:relative}.faq summary:after{content:"+";position:absolute;right:0;color:var(--gold);font-size:20px;top:12px}.faq details[open] summary:after{content:"−"}.faq details p{font-size:12px;color:var(--muted);margin:0;padding:0 0 18px}
+    .cta{background:var(--navy);color:#fff;padding:72px 0}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}.cta h2{font:500 clamp(30px,4vw,42px)/1.15 Georgia,serif;margin:10px 0}.cta p{color:#c3ccd5;font-size:13px;margin:0;max-width:570px}
+    footer{background:#0b1520;color:#c4cdd6;padding:48px 0 22px}.footer-grid{display:grid;grid-template-columns:1.3fr .8fr .9fr;gap:45px}.footer-brand strong{color:#fff}.footer-grid h4{font-size:12px;color:var(--gold2);letter-spacing:1px;text-transform:uppercase;margin:0 0 15px}.footer-grid p,.footer-grid a{font-size:12px;color:#aeb9c4}.footer-grid a{display:block;margin:8px 0}.copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:35px;padding-top:18px;font-size:10px;color:#84919e;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .wa-float{position:fixed;right:22px;bottom:22px;z-index:30;background:#187b55;color:#fff;border-radius:50px;padding:13px 18px;box-shadow:0 8px 25px rgba(0,0,0,.2);font-size:12px;font-weight:800}
+    @media(max-width:900px){.links{gap:14px}.links a{font-size:11px}.hero-grid{gap:30px}.about-grid{gap:35px}}
+    @media(max-width:720px){.container{width:min(100% - 32px,560px)}.topline .container{justify-content:center}.nav{height:68px}.menu{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;padding:18px 24px 24px;box-shadow:0 18px 25px rgba(0,0,0,.08);flex-direction:column;align-items:stretch}.links.open{display:flex}.links a{font-size:13px;padding:8px}.nav>.btn{display:none}.hero{padding:70px 0 62px}.hero-grid{grid-template-columns:1fr;gap:35px}.hero-card{max-width:480px}.trust-grid{grid-template-columns:repeat(2,1fr);gap:18px 8px}.trust-item{justify-content:flex-start;font-size:10px}.trust-icon{flex:0 0 32px}.services{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr}.about-panel{order:2}.about-copy h2{font-size:34px}section{padding:65px 0}.cta-inner{display:block}.cta-inner .btn{margin-top:24px}.footer-grid{grid-template-columns:1fr 1fr;gap:28px}.footer-grid>div:first-child{grid-column:1/-1}}
+    .links{color:#e8e2d7}.links a{color:#e8e2d7}.links.open{background:#0d1420;border-top:1px solid rgba(200,168,107,.25)}.brand-logo{filter:drop-shadow(0 2px 8px rgba(0,0,0,.25))}@media(max-width:720px){.brand-logo{width:170px;height:62px}.footer .brand-logo{width:190px;height:82px}}@media(max-width:460px){.services{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero h1{font-size:43px}.hero-card{padding:24px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.wa-float{right:13px;bottom:13px}}
+  </style>
+</head>
+<body>
+  <div class="topline"><div class="container"><span>Pendampingan legalitas usaha di seluruh Indonesia</span><span>Konsultasi awal melalui WhatsApp</span></div></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#beranda" aria-label="Manggala Legalitas">
+        <img class="brand-logo" src="brand-logo.svg" alt="MANGGALA LEGALITAS — Solusi Legalitas Bisnis Anda">
+      </a>
+      <button class="menu" type="button" aria-label="Buka menu" aria-expanded="false" onclick="const nav=document.querySelector('.links');const isOpen=nav.classList.toggle('open');this.setAttribute('aria-expanded',String(isOpen));this.setAttribute('aria-label',isOpen?'Tutup menu':'Buka menu')">☰</button>
+      <nav class="links" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a><a href="layanan.html">Layanan</a><a href="fitur.html">Keunggulan</a><a href="testimoni.html">Testimoni</a><a href="blog.html">Artikel</a><a href="tentang.html">Tentang Kami</a><a href="kontak.html">Kontak</a>
+      </nav>
+      <a class="btn btn-gold" href="https://wa.me/6285287835130?text=Halo%20Manggala%20Legalitas%2C%20saya%20ingin%20konsultasi.">Konsultasi Sekarang ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Mitra pengurusan legalitas usaha</div>
+          <h1>Legalitas Usaha Lebih Mudah. <em>Bisnis Melangkah</em> Lebih Percaya Diri.</h1>
+          <p>Konsultasikan kebutuhan legalitas dan perizinan usaha Anda bersama Manggala Legalitas. Pendampingan yang terarah, informasi yang transparan, dan layanan untuk pelaku usaha di seluruh Indonesia.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="https://wa.me/6285287835130?text=Halo%20Manggala%20Legalitas%2C%20saya%20ingin%20konsultasi%20legalitas%20usaha.">Konsultasi via WhatsApp ↗</a>
+            <a class="btn btn-outline" href="#layanan">Jelajahi Layanan</a>
+          </div>
+          <div class="hero-note">Setiap kebutuhan ditinjau berdasarkan jenis usaha dan ketentuan yang berlaku.</div>
+        </div>
+        <aside class="hero-card">
+          <div class="seal">M</div>
+          <div class="eyebrow">Solusi legalitas terarah</div>
+          <h3>Bangun usaha dengan fondasi legalitas yang tepat.</h3>
+          <p>Mulai dari mengenali kebutuhan dokumen, menyiapkan persyaratan, hingga memahami tahapan pengurusannya.</p>
+          <ul class="hero-list"><li>NIB & perizinan OSS RBA</li><li>Pendirian PT, CV & PT Perorangan</li><li>SKK dan SBU Konstruksi</li><li>Konsultasi legalitas usaha</li></ul>
+        </aside>
+      </div>
+    </section>
+
+    <div class="trust"><div class="container trust-grid">
+      <div class="trust-item"><span class="trust-icon">◎</span>Jangkauan seluruh Indonesia</div>
+      <div class="trust-item"><span class="trust-icon">◇</span>Alur layanan terarah</div>
+      <div class="trust-item"><span class="trust-icon">✓</span>Informasi transparan</div>
+      <div class="trust-item"><span class="trust-icon">↗</span>Konsultasi mudah</div>
+    </div></div>
+
+    <section id="layanan">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Layanan kami</div><h2>Solusi Legalitas untuk Setiap Tahap Usaha</h2><p>Pilih layanan sesuai kebutuhan. Tim Manggala Legalitas membantu menjelaskan persyaratan, tahapan, dan estimasi biaya sebelum proses dimulai.</p></div>
+        <div class="services">
+          <article class="service"><div class="service-icon">▤</div><h3>NIB & OSS RBA</h3><p>Pendampingan pendaftaran Nomor Induk Berusaha, pemilihan KBLI, dan pemahaman perizinan berbasis risiko.</p><a class="more" href="https://wa.me/6285287835130?text=Saya%20ingin%20konsultasi%20NIB%20dan%20OSS%20RBA.">KONSULTASIKAN →</a></article>
+          <article class="service"><div class="service-icon">▣</div><h3>Pendirian PT & CV</h3><p>Informasi dan pendampingan proses pendirian badan usaha sesuai bentuk dan kebutuhan bisnis.</p><a class="more" href="https://wa.me/6285287835130?text=Saya%20ingin%20konsultasi%20pendirian%20PT%20atau%20CV.">KONSULTASIKAN →</a></article>
+          <article class="service"><div class="service-icon">⌂</div><h3>PT Perorangan</h3><p>Pendampingan memahami persyaratan dan tahapan pendirian PT Perorangan bagi usaha yang memenuhi kriteria.</p><a class="more" href="https://wa.me/6285287835130?text=Saya%20ingin%20konsultasi%20PT%20Perorangan.">KONSULTASIKAN →</a></article>
+          <article class="service"><div class="service-icon">⚒</div><h3>SKK Konstruksi</h3><p>Informasi persyaratan, jenjang, klasifikasi, dan proses sertifikasi kompetensi kerja konstruksi.</p><a class="more" href="https://wa.me/6285287835130?text=Saya%20ingin%20konsultasi%20SKK%20Konstruksi.">KONSULTASIKAN →</a></article>
+          <article class="service"><div class="service-icon">▥</div><h3>SBU Konstruksi</h3><p>Pendampingan kebutuhan Sertifikat Badan Usaha konstruksi sesuai klasifikasi dan kualifikasi yang relevan.</p><a class="more" href="https://wa.me/6285287835130?text=Saya%20ingin%20konsultasi%20SBU%20Konstruksi.">KONSULTASIKAN →</a></article>
+          <article class="service"><div class="service-icon">◈</div><h3>Izin Operasional & Standar</h3><p>Konsultasi kebutuhan sertifikat standar, izin operasional, dan persyaratan lanjutan berdasarkan bidang usaha.</p><a class="more" href="https://wa.me/6285287835130?text=Saya%20ingin%20konsultasi%20izin%20operasional%20dan%20sertifikat%20standar.">KONSULTASIKAN →</a></article>
+          <article class="service"><div class="service-icon">⌘</div><h3>Perubahan Data Usaha</h3><p>Informasi pendampingan perubahan data badan usaha dan pembaruan dokumen legalitas yang diperlukan.</p><a class="more" href="https://wa.me/6285287835130?text=Saya%20ingin%20konsultasi%20perubahan%20data%20usaha.">KONSULTASIKAN →</a></article>
+          <article class="service"><div class="service-icon">▧</div><h3>Legalitas Perusahaan</h3><p>Peninjauan kebutuhan dokumen legalitas perusahaan dan arahan tahapan pemenuhannya.</p><a class="more" href="https://wa.me/6285287835130?text=Saya%20ingin%20konsultasi%20legalitas%20perusahaan.">KONSULTASIKAN →</a></article>
+          <article class="service"><div class="service-icon">✧</div><h3>Konsultasi Perizinan</h3><p>Diskusikan kebutuhan perizinan berdasarkan kegiatan, lokasi, skala, dan tingkat risiko usaha Anda.</p><a class="more" href="https://wa.me/6285287835130?text=Saya%20ingin%20konsultasi%20perizinan%20usaha.">KONSULTASIKAN →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="proses">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Proses layanan</div><h2>Jelas dari Konsultasi hingga Selesai</h2><p>Anda mengetahui kebutuhan dokumen dan tahapan pekerjaan sebelum menyetujui proses pengurusan.</p></div>
+        <div class="steps">
+          <article class="step"><div class="step-no">01</div><h3>Konsultasi Kebutuhan</h3><p>Ceritakan jenis usaha, lokasi, dan dokumen yang ingin diurus.</p></article>
+          <article class="step"><div class="step-no">02</div><h3>Pemeriksaan Persyaratan</h3><p>Kebutuhan dan kelengkapan dokumen ditinjau sesuai ketentuan layanan.</p></article>
+          <article class="step"><div class="step-no">03</div><h3>Penawaran & Proses</h3><p>Estimasi biaya, ruang lingkup jasa, dan tahapan disampaikan sebelum pekerjaan berjalan.</p></article>
+          <article class="step"><div class="step-no">04</div><h3>Penyelesaian & Serah Terima</h3><p>Hasil dan dokumen yang tersedia disampaikan kepada klien sesuai proses resmi.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang">
+      <div class="container about-grid">
+        <div class="about-panel"><div class="kicker">Manggala Legalitas</div><h3>Mendampingi proses. Menjelaskan setiap langkah.</h3><p>Kami mengutamakan komunikasi yang jelas agar pelaku usaha memahami dokumen yang dibutuhkan, tahapan pengurusan, serta hal-hal yang perlu dipersiapkan.</p></div>
+        <div class="about-copy"><div class="kicker">Tentang kami</div><h2>Legalitas Bukan Sekadar Dokumen. Ini Fondasi Usaha.</h2><p>Manggala Legalitas hadir untuk membantu pelaku usaha memahami dan menyiapkan kebutuhan legalitas serta perizinan secara lebih terarah. Layanan diberikan berdasarkan kebutuhan masing-masing klien dan ketentuan resmi yang berlaku.</p><ul class="checks"><li>Komunikasi dan ruang lingkup layanan dijelaskan sejak awal.</li><li>Persyaratan disesuaikan dengan jenis dan skala usaha.</li><li>Estimasi biaya disampaikan sebelum proses disepakati.</li><li>Tidak menjanjikan penerbitan dokumen di luar kewenangan instansi terkait.</li></ul><a class="btn btn-gold" href="https://wa.me/6285287835130?text=Halo%2C%20saya%20ingin%20mengenal%20layanan%20Manggala%20Legalitas.">Hubungi Manggala Legalitas ↗</a></div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container"><div class="section-head"><div class="kicker">Pertanyaan umum</div><h2>Yang Sering Ditanyakan</h2><p>Informasi awal sebelum Anda memulai konsultasi.</p></div>
+        <div class="faq-list">
+          <details><summary>Apakah Manggala Legalitas melayani seluruh Indonesia?</summary><p>Ya. Konsultasi dan pendampingan awal dapat dilakukan secara online untuk kebutuhan klien dari berbagai wilayah Indonesia. Persyaratan tertentu dapat bergantung pada lokasi dan jenis kegiatan usaha.</p></details>
+          <details><summary>Berapa biaya pengurusan legalitas usaha?</summary><p>Biaya bergantung pada jenis layanan, kondisi dokumen, tingkat kompleksitas, dan biaya resmi atau pihak ketiga yang mungkin berlaku. Estimasi akan dijelaskan sebelum pekerjaan disepakati.</p></details>
+          <details><summary>Dokumen apa yang perlu disiapkan?</summary><p>Persyaratan berbeda untuk setiap layanan. Sampaikan jenis usaha dan kebutuhan Anda melalui WhatsApp agar daftar dokumen yang relevan dapat dijelaskan.</p></details>
+          <details><summary>Apakah dokumen pasti terbit setelah menggunakan jasa?</summary><p>Tidak ada pihak jasa yang dapat menjamin keputusan instansi atau lembaga sertifikasi. Penerbitan mengikuti pemeriksaan, kelayakan, asesmen bila diperlukan, dan ketentuan resmi yang berlaku.</p></details>
+          <details><summary>Bagaimana cara memulai pengurusan?</summary><p>Hubungi WhatsApp Manggala Legalitas, jelaskan kebutuhan Anda, lalu minta informasi persyaratan, estimasi biaya, dan ruang lingkup layanan sebelum menyetujui proses.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta"><div class="container cta-inner"><div><div class="eyebrow">Mulai dari konsultasi</div><h2>Urus Legalitas Usaha dengan Lebih Terarah.</h2><p>Ceritakan kebutuhan usaha Anda. Kami bantu jelaskan pilihan layanan, dokumen yang diperlukan, dan tahapan berikutnya.</p></div><a class="btn btn-gold" href="https://wa.me/6285287835130?text=Halo%20Manggala%20Legalitas%2C%20saya%20ingin%20konsultasi%20kebutuhan%20legalitas%20usaha.">Konsultasi WhatsApp ↗</a></div></section>
+  </main>
+
+  <footer><div class="container"><div class="footer-grid">
+    <div><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="brand-logo.svg" alt="MANGGALA LEGALITAS — Solusi Legalitas Bisnis Anda"></a><p style="max-width:330px;margin-top:18px">Pendampingan kebutuhan legalitas dan perizinan usaha dengan komunikasi yang jelas dan proses yang terarah.</p></div>
+    <div><h4>Navigasi</h4><a href="layanan.html">Layanan</a><a href="fitur.html">Keunggulan</a><a href="testimoni.html">Testimoni</a><a href="blog.html">Artikel</a><a href="tentang.html">Tentang Kami</a><a href="kontak.html">Kontak</a></div>
+    <div><h4>Hubungi Kami</h4><p>WhatsApp</p><a href="https://wa.me/6285287835130">0852-8783-5130</a><p>Jangkauan layanan</p><p>Seluruh Indonesia</p></div>
+  </div><div class="copyright"><span>© <span id="year"></span> Manggala Legalitas. Hak cipta dilindungi.</span><span>Informasi layanan mengikuti ketentuan resmi yang berlaku.</span></div></div></footer>
+  <a class="wa-float" href="https://wa.me/6285287835130?text=Halo%20Manggala%20Legalitas%2C%20saya%20ingin%20konsultasi." aria-label="Chat WhatsApp">WhatsApp ↗</a>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));</script>
+</body>
+</html>
