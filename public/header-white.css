@@ -1,0 +1,17 @@
+/* Header navigation color harmonization */
+.site-header .main-nav a,
+.site-header .main-nav a:visited,
+.site-header .menu-toggle,
+header .links a,
+header .menu {
+  color: #fff !important;
+}
+.site-header .main-nav a:hover,
+header .links a:hover {
+  color: #fff !important;
+}
+.site-header .main-nav,
+.site-header .main-nav.open,
+header .links.open {
+  background-color: #0b1420;
+}
