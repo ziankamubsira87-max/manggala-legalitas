@@ -40,6 +40,28 @@
     header .menu{color:#101d35!important}
     @media(max-width:760px){header .links{background:#fff!important;border-top:1px solid #e8e5dd!important}header .links a{color:#101d35!important}}
   
+
+    /* Premium PT formation package panel */
+    .company-package{padding:82px 0;background:linear-gradient(135deg,#0a101b,#14243a);color:#fff;position:relative;overflow:hidden}
+    .company-package:before{content:"";position:absolute;width:460px;height:460px;border:1px solid rgba(200,168,107,.16);border-radius:50%;right:-130px;top:-180px;box-shadow:0 0 0 45px rgba(200,168,107,.035),0 0 0 95px rgba(200,168,107,.025)}
+    .package-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center}
+    .package-copy .kicker{color:#e0c58e}
+    .package-copy h2{font:850 clamp(32px,4vw,48px)/1.12 Manrope,sans-serif;letter-spacing:-.045em;color:#fff;margin:14px 0}
+    .package-intro{font-size:14px;color:#cbd3dd;max-width:700px;margin:0 0 24px}
+    .package-includes{list-style:none;padding:0;margin:0;display:grid;gap:0}
+    .package-includes li{display:flex;gap:15px;padding:17px 0;border-top:1px solid rgba(255,255,255,.13)}
+    .package-includes li>span{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(200,168,107,.16);color:#e0c58e;font-weight:900}
+    .package-includes strong{display:block;color:#fff;font:800 15px Manrope,sans-serif}
+    .package-includes small{display:block;color:#b8c3cf;font-size:12px;margin-top:4px;line-height:1.6}
+    .package-price{padding:34px;background:#fff;color:#172235;border:1px solid rgba(200,168,107,.75);border-radius:10px;box-shadow:0 22px 55px rgba(0,0,0,.22)}
+    .package-label{font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:#8a7048;font-weight:850}
+    .package-amount{font:900 clamp(34px,4vw,48px)/1.15 Manrope,sans-serif;letter-spacing:-.05em;color:#101d35;margin:12px 0}
+    .package-amount small{display:block;font:700 12px "DM Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#7b8490;margin-bottom:5px}
+    .package-price p{font-size:12px;color:#667182;line-height:1.75;margin:0 0 22px}
+    .package-price .btn{width:100%;font-weight:850}
+    .package-disclaimer{display:block;color:#818a96;font-size:10px;line-height:1.6;margin-top:17px}
+    @media(max-width:760px){.company-package{padding:62px 0}.package-grid{grid-template-columns:1fr;gap:28px}.package-price{padding:27px}.package-copy h2{font-size:34px}}
+
     /* Accessible services dropdown */
     .nav-dropdown{position:relative;display:inline-flex;align-items:center}
     .nav-dropdown>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px}
@@ -125,6 +147,29 @@
           <article class="service"><div class="service-icon">▧</div><h3>Legalitas Perusahaan</h3><p>Peninjauan kebutuhan dokumen legalitas perusahaan dan arahan tahapan pemenuhannya.</p><a class="more" href="https://wa.me/6285287835130?text=Saya%20ingin%20konsultasi%20legalitas%20perusahaan.">KONSULTASIKAN →</a></article>
           <article class="service"><div class="service-icon">✧</div><h3>Konsultasi Perizinan</h3><p>Diskusikan kebutuhan perizinan berdasarkan kegiatan, lokasi, skala, dan tingkat risiko usaha Anda.</p><a class="more" href="https://wa.me/6285287835130?text=Saya%20ingin%20konsultasi%20perizinan%20usaha.">KONSULTASIKAN →</a></article>
         </div>
+      </div>
+    </section>
+
+    <section class="company-package" id="paket-pendirian">
+      <div class="container package-grid">
+        <div class="package-copy">
+          <div class="kicker">Paket pendirian badan usaha</div>
+          <h2>Dirikan PT dengan Legalitas yang Lebih Terarah.</h2>
+          <p class="package-intro">Satu pendampingan untuk membantu menyiapkan dokumen dasar pendirian dan perizinan perusahaan sesuai kebutuhan serta ketentuan yang berlaku.</p>
+          <ul class="package-includes">
+            <li><span>✓</span><div><strong>Akta Pendirian + SK Kemenkumham</strong><small>Dokumen pendirian dan pengesahan badan hukum sesuai proses yang berlaku.</small></div></li>
+            <li><span>✓</span><div><strong>NPWP Perusahaan + NIB (OSS)</strong><small>Pendampingan pengurusan identitas perpajakan dan Nomor Induk Berusaha sesuai persyaratan.</small></div></li>
+            <li><span>✓</span><div><strong>Izin usaha sesuai bidang (KBLI)</strong><small>Penyesuaian kegiatan usaha dan perizinan berbasis risiko sesuai klasifikasi yang relevan.</small></div></li>
+            <li><span>✓</span><div><strong>Garansi uang kembali bila tidak terbit*</strong><small>Berlaku sesuai ruang lingkup, penyebab kegagalan, dan syarat garansi tertulis yang disepakati sebelum pembayaran.</small></div></li>
+          </ul>
+        </div>
+        <aside class="package-price">
+          <div class="package-label">Biaya jasa pendampingan</div>
+          <div class="package-amount"><small>Mulai</small>Rp 1 Juta</div>
+          <p>Biaya jasa disampaikan secara transparan. Rincian biaya resmi, notaris, atau pihak ketiga (jika ada) dijelaskan terpisah sebelum proses disetujui.</p>
+          <a class="btn btn-gold" href="https://wa.me/6285287835130?text=Halo%20Manggala%20Legalitas%2C%20saya%20ingin%20konsultasi%20paket%20pendirian%20PT%20mulai%20Rp1%20juta.">Mulai Sekarang ↗</a>
+          <small class="package-disclaimer">*Garansi harus tercantum dalam kesepakatan tertulis. Penerbitan dokumen tetap mengikuti verifikasi dan keputusan instansi berwenang.</small>
+        </aside>
       </div>
     </section>
 
