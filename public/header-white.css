@@ -1,17 +1,6 @@
-/* Header navigation color harmonization */
-.site-header .main-nav a,
-.site-header .main-nav a:visited,
-.site-header .menu-toggle,
-header .links a,
-header .menu {
-  color: #fff !important;
-}
-.site-header .main-nav a:hover,
-header .links a:hover {
-  color: #fff !important;
-}
-.site-header .main-nav,
-.site-header .main-nav.open,
-header .links.open {
-  background-color: #0b1420;
-}
+/* Header white band — logo through consultation CTA */
+.site-header{background:#fff!important;border-bottom:1px solid #e8e5dd!important;box-shadow:0 5px 22px rgba(16,29,53,.06)!important}
+.site-header .main-nav a,.site-header .main-nav a:visited{color:#101d35!important}
+.site-header .main-nav a:hover,.site-header .main-nav a[aria-current=page]{color:#a17e45!important}
+.site-header .menu-toggle{color:#101d35!important}
+.site-header .main-nav,.site-header .main-nav.open{background:#fff!important}
