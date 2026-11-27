@@ -35,7 +35,7 @@
       <a class="brand" href="#beranda" aria-label="Manggala Legalitas">
         <img class="brand-logo" src="brand-logo.svg" alt="MANGGALA LEGALITAS — Solusi Legalitas Bisnis Anda">
       </a>
-      <button class="menu" aria-label="Buka menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+      <button class="menu" type="button" aria-label="Buka menu" aria-expanded="false" onclick="const nav=document.querySelector('.links');const isOpen=nav.classList.toggle('open');this.setAttribute('aria-expanded',String(isOpen));this.setAttribute('aria-label',isOpen?'Tutup menu':'Buka menu')">☰</button>
       <nav class="links" aria-label="Navigasi utama">
         <a href="index.html">Beranda</a><a href="layanan.html">Layanan</a><a href="fitur.html">Keunggulan</a><a href="testimoni.html">Testimoni</a><a href="blog.html">Artikel</a><a href="tentang.html">Tentang Kami</a><a href="kontak.html">Kontak</a>
       </nav>
