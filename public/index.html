@@ -47,6 +47,20 @@
     .dropdown-menu a{display:block;padding:10px 12px;border-radius:6px;color:#101d35!important;font-size:12px!important;white-space:nowrap}
     .dropdown-menu a:hover{background:#f5f1e9;color:#9b743d!important}
     @media(max-width:720px){.nav-dropdown{display:block;width:100%}.nav-dropdown>summary{padding:8px;font-size:13px}.dropdown-menu{position:static;min-width:0;margin:0 0 6px 10px;padding:5px;border:0;border-left:2px solid #c8a86b;border-radius:0;box-shadow:none}.dropdown-menu a{white-space:normal;padding:8px 10px}}
+ 
+    /* Refined typography and animated WhatsApp shortcut */
+    body{font-family:"DM Sans",sans-serif}
+    h1,h2,h3,.hero-card h3,.section-head h2,.cta h2{font-family:"Manrope",sans-serif;letter-spacing:-.04em}
+    h1{font-weight:750;line-height:1.12}
+    .section-head h2,.cta h2{font-weight:700}
+    .wa-float{position:fixed;display:flex;align-items:center;justify-content:center;gap:8px;min-width:58px;min-height:58px;padding:14px;border:3px solid #fff;border-radius:50%;background:linear-gradient(145deg,#25d366,#0c9f55);color:#fff;box-shadow:0 8px 24px rgba(12,159,85,.32),0 2px 7px rgba(0,0,0,.16);animation:wa-breathe 2.8s ease-in-out infinite;isolation:isolate}
+    .wa-float:before,.wa-float:after{content:"";position:absolute;inset:-7px;border:2px solid rgba(37,211,102,.55);border-radius:inherit;animation:wa-ring 2.8s ease-out infinite;pointer-events:none}
+    .wa-float:after{inset:-13px;border-width:1px;animation-delay:.7s}
+    .wa-float:hover{transform:translateY(-3px) scale(1.06);box-shadow:0 12px 28px rgba(12,159,85,.4)}
+    @keyframes wa-breathe{0%,100%{translate:0 0;scale:1}50%{translate:0 -3px;scale:1.04}}
+    @keyframes wa-ring{0%{scale:.88;opacity:.8}100%{scale:1.32;opacity:0}}
+    @media(prefers-reduced-motion:reduce){.wa-float,.wa-float:before,.wa-float:after{animation:none}}
+
  </style>
 </head>
 <body>
