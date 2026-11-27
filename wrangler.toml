@@ -5,3 +5,5 @@ main = "src/worker.js"
 [assets]
 directory = "./public"
 binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
