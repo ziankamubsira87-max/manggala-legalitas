@@ -63,3 +63,17 @@ body{background:#fff}
  .main-nav .dropdown-menu{position:static;min-width:0;margin:2px 0 8px 10px;padding:5px;border:0;border-left:2px solid var(--gold);border-radius:0;box-shadow:none}
  .main-nav .dropdown-menu a{font-size:13px;padding:8px 10px;white-space:normal}
 }
+
+
+/* Elegant typography and subtle WhatsApp attention animation */
+body{font-family:"DM Sans",sans-serif}
+h1,h2,h3,.brand,.panel-top,.num,.service>span{font-family:"Manrope",sans-serif}
+h1,h2{letter-spacing:-.045em}
+h3{letter-spacing:-.025em}
+.wa-float{animation:wa-breathe 2.8s ease-in-out infinite;will-change:transform;isolation:isolate}
+.wa-float:before{content:"";position:absolute;inset:-6px;border:2px solid rgba(37,211,102,.58);border-radius:inherit;animation:wa-ring 2.8s ease-out infinite;pointer-events:none}
+.wa-float:after{content:"";position:absolute;inset:-12px;border:1px solid rgba(37,211,102,.28);border-radius:inherit;animation:wa-ring 2.8s ease-out .7s infinite;pointer-events:none}
+.wa-float svg{position:relative;z-index:1}
+@keyframes wa-breathe{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-3px) scale(1.035)}}
+@keyframes wa-ring{0%{transform:scale(.88);opacity:.8}100%{transform:scale(1.32);opacity:0}}
+@media(prefers-reduced-motion:reduce){.wa-float,.wa-float:before,.wa-float:after{animation:none}}
