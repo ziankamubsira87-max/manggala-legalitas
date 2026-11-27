@@ -17,3 +17,5 @@ Website profil dan konsultasi layanan legalitas usaha.
 
 ## Deploy
 Project menggunakan Cloudflare Workers Static Assets. Aset website berada di `public/`, konfigurasi pada `wrangler.toml`, dan entrypoint pada `src/worker.js`.
+
+Deployment dikelola melalui Cloudflare Workers Builds dari branch `main`.
