@@ -1,0 +1,7 @@
+name = "manggala-legal"
+compatibility_date = "2026-11-28"
+main = "src/worker.js"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
