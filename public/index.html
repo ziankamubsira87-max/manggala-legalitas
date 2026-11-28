@@ -86,7 +86,14 @@
     @keyframes wa-ring{0%{scale:.88;opacity:.8}100%{scale:1.32;opacity:0}}
     @media(prefers-reduced-motion:reduce){.wa-float,.wa-float:before,.wa-float:after{animation:none}}
 
- </style>
+ 
+    /* Rotating headline hooks — accessible, responsive, brand-safe */
+    .hero-rotating-title{max-width:760px;font-size:clamp(39px,5vw,62px);line-height:1.12}
+    .hero-rotating-title .rotating-hook{display:inline-block;min-height:2.24em;color:var(--gold2);transition:opacity .32s ease,transform .32s ease}
+    .hero-rotating-title .rotating-hook.is-changing{opacity:0;transform:translateY(10px)}
+    @media(max-width:720px){.hero-rotating-title{font-size:clamp(34px,9vw,45px)}.hero-rotating-title .rotating-hook{min-height:2.6em}}
+    @media(prefers-reduced-motion:reduce){.hero-rotating-title .rotating-hook{transition:none}}
+  </style>
 </head>
 <body>
   <div class="topline"><div class="container"><span>Pendampingan legalitas usaha di seluruh Indonesia</span><span>Konsultasi awal melalui WhatsApp</span></div></div>
@@ -108,7 +115,7 @@
       <div class="container hero-grid">
         <div>
           <div class="eyebrow">Mitra pengurusan legalitas usaha</div>
-          <h1>Legalitas Usaha Lebih Mudah. <em>Bisnis Melangkah</em> Lebih Percaya Diri.</h1>
+          <h1 class="hero-rotating-title">Dari UMKM hingga Perusahaan,<br><em class="rotating-hook" aria-live="polite">Kami Bantu Urus Kebutuhan Legalitas Anda</em></h1>
           <p>Konsultasikan kebutuhan legalitas dan perizinan usaha Anda bersama Manggala Legalitas. Pendampingan yang terarah, informasi yang transparan, dan layanan untuk pelaku usaha di seluruh Indonesia.</p>
           <div class="hero-actions">
             <a class="btn btn-gold" href="https://wa.me/6285287835130?text=Halo%20Manggala%20Legalitas%2C%20saya%20ingin%20konsultasi%20legalitas%20usaha.">Konsultasi via WhatsApp ↗</a>
@@ -232,5 +239,31 @@
     if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',scan,{once:true}); else scan();
   })();
   </script>
+
+  <script>
+  // Rotate concise conversion-focused hooks in the homepage hero.
+  (() => {
+    const target = document.querySelector('.rotating-hook');
+    if (!target) return;
+    const hooks = [
+      'Kami Bantu Urus Kebutuhan Legalitas Anda',
+      'Rapikan Legalitas, Fokus Kembangkan Bisnis',
+      'Urus NIB, OSS, PT, CV hingga PT PMA',
+      'Jangan Biarkan Urusan Legal Menghambat Usaha',
+      'Bangun Bisnis dengan Fondasi Legal yang Tepat'
+    ];
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let index = 0;
+    window.setInterval(() => {
+      target.classList.add('is-changing');
+      window.setTimeout(() => {
+        index = (index + 1) % hooks.length;
+        target.textContent = hooks[index];
+        target.classList.remove('is-changing');
+      }, 330);
+    }, 3400);
+  })();
+  </script>
+
 </body>
 </html>
