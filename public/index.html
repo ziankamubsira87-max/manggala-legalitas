@@ -125,6 +125,32 @@
     .welcome-ticker:hover .welcome-track{animation-play-state:paused}
     @keyframes welcome-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
     @media(prefers-reduced-motion:reduce){.welcome-track{animation:none;transform:none}.welcome-message[aria-hidden="true"]{display:none}}
+
+    
+    /* Manggala Legalitas: charcoal, antique gold & warm ivory identity */
+    :root{--navy:#191713;--navy2:#252019;--gold:#b99455;--gold2:#dfc38e;--ink:#29251f;--muted:#756e63;--paper:#f5f1e9;--line:#e7dfd1;--shadow:0 18px 55px rgba(35,27,17,.10)}
+    .hero{background:linear-gradient(112deg,rgba(24,21,17,.99),rgba(48,39,27,.96)),radial-gradient(circle at 82% 35%,#786342,transparent 36%)}
+    .company-package{background:linear-gradient(135deg,#191713,#33291d)}
+    .topline{background:linear-gradient(90deg,#171410,#33291d,#171410)}
+    header{border-bottom-color:rgba(185,148,85,.28)!important}
+    .brand strong{color:#9b7844}
+    .brand small{color:#746b5d}
+    .btn-gold{background:#b99455;color:#201a12}
+    .btn-gold:hover{background:#dfc38e}
+    .hero-card{background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.055));border-color:rgba(223,195,142,.42)}
+    .hero-card .seal{border-color:var(--gold2);color:var(--gold2)}
+    .card-brand-logo{display:block;width:190px;height:76px;object-fit:contain;object-position:left center;margin:0 0 20px;filter:drop-shadow(0 3px 7px rgba(0,0,0,.28))}
+    .trust{background:#f2ede4}
+    .trust-icon,.service-icon{background:#eee5d5;color:#92703d}
+    .service:hover{border-color:#cbb58f}
+    .package-price{border-color:rgba(185,148,85,.8)}
+    .package-amount{color:#292117}
+    .package-label,.kicker,.more{color:#96713b}
+    .about-panel{background:linear-gradient(145deg,#211c15,#3b3021)}
+    .footer{background:#171410}
+    footer{background:#171410}
+    .wa-float{background:linear-gradient(145deg,#25b967,#0c8f50)}
+    @media(max-width:720px){.card-brand-logo{width:170px;height:68px}}
 \n  </style>
 </head>
 <body>
@@ -163,7 +189,7 @@
           <div class="hero-note">Setiap kebutuhan ditinjau berdasarkan jenis usaha dan ketentuan yang berlaku.</div>
         </div>
         <aside class="hero-card">
-          <div class="seal">M</div>
+          <img class="card-brand-logo" src="brand-logo.webp" alt="Logo Manggala Legalitas">
           <div class="eyebrow">Solusi legalitas terarah</div>
           <h3>Bangun usaha dengan fondasi legalitas yang tepat.</h3>
           <p>Mulai dari mengenali kebutuhan dokumen, menyiapkan persyaratan, hingga memahami tahapan pengurusannya.</p>
