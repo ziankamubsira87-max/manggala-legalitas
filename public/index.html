@@ -115,10 +115,27 @@
       .brand:hover .brand-logo{transform:translateY(-2px);filter:drop-shadow(-1px -1px 0 rgba(255,255,255,.95)) drop-shadow(1px 1px 0 rgba(200,168,107,.75)) drop-shadow(0 4px 3px rgba(16,29,53,.30)) drop-shadow(0 10px 14px rgba(16,29,53,.22)) !important}
     }
 
-  </style>
+
+    /* Elegant welcome ticker */
+    .topline{overflow:hidden;padding:0;background:linear-gradient(90deg,#090d15,#17263a,#090d15);border-bottom:1px solid rgba(200,168,107,.35)}
+    .welcome-ticker{width:100%;overflow:hidden}
+    .welcome-track{display:flex;width:max-content;animation:welcome-scroll 34s linear infinite;will-change:transform}
+    .welcome-message{display:block;flex:0 0 auto;padding:10px 34px;color:#f3ead8;font-size:11px;font-weight:650;letter-spacing:.055em;white-space:nowrap}
+    .welcome-message i{font-style:normal;color:#d8b875;padding:0 17px}
+    .welcome-ticker:hover .welcome-track{animation-play-state:paused}
+    @keyframes welcome-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    @media(prefers-reduced-motion:reduce){.welcome-track{animation:none;transform:none}.welcome-message[aria-hidden="true"]{display:none}}
+\n  </style>
 </head>
 <body>
-  <div class="topline"><div class="container"><span>Pendampingan legalitas usaha di seluruh Indonesia</span><span>Konsultasi awal melalui WhatsApp</span></div></div>
+  <div class="topline" role="region" aria-label="Informasi Manggala Legalitas">
+    <div class="welcome-ticker">
+      <div class="welcome-track">
+        <span class="welcome-message">Selamat Datang di Manggala Legalitas <i>✦</i> Dari UMKM hingga Perusahaan, Kami Bantu Urus Kebutuhan Legalitas Anda <i>✦</i> NIB, OSS, PT, CV, PT PMA, SKK &amp; SBU <i>✦</i> Konsultasi Awal via WhatsApp</span>
+        <span class="welcome-message" aria-hidden="true">Selamat Datang di Manggala Legalitas <i>✦</i> Dari UMKM hingga Perusahaan, Kami Bantu Urus Kebutuhan Legalitas Anda <i>✦</i> NIB, OSS, PT, CV, PT PMA, SKK &amp; SBU <i>✦</i> Konsultasi Awal via WhatsApp</span>
+      </div>
+    </div>
+  </div>
   <header>
     <div class="container nav">
       <a class="brand" href="#beranda" aria-label="Manggala Legalitas">
