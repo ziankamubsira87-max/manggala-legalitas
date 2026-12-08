@@ -189,7 +189,20 @@
 .hero-background-image{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;object-position:center 42%!important;opacity:1!important;visibility:visible!important;z-index:0!important;pointer-events:none!important}
 .hero>.container{position:relative!important;z-index:2!important}
 .hero:after{z-index:1!important;pointer-events:none}
-@media(max-width:720px){.hero-background-image{object-position:62% center!important}}
+@media(max-width:720px){
+  .hero{display:block!important;min-height:0!important;padding:0!important;background:#191713!important}
+  .hero-background-image{
+    position:relative!important;inset:auto!important;display:block!important;
+    width:100%!important;height:auto!important;max-width:100%!important;
+    aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important;
+    opacity:1!important;visibility:visible!important;z-index:0!important;
+  }
+  .hero>.container{width:min(100% - 32px,560px);padding:34px 0 42px;position:relative!important;z-index:2!important}
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero-card{justify-self:stretch;max-width:none;padding:22px;background:rgba(6,15,28,.72)}
+  .hero h1{font-size:clamp(35px,10vw,48px)}
+  .hero p{font-size:14px}
+}
   </style>
 </head>
 <body>
