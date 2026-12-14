@@ -48,7 +48,8 @@ body{background:#fff}
 .wa-float{background:linear-gradient(145deg,#25d366,#0c9f55)}
 @media(max-width:700px){.main-nav{background:#0d1420;border-top:1px solid rgba(200,168,107,.2)}.main-nav a{color:#f3eee5}.brand-logo{width:172px;height:64px}.footer .brand-logo{width:190px;height:86px}}
 
-/* Facebook quick link: visible beside the mobile menu */
-.facebook-top{display:none}
-.main-nav a[href^="https://www.facebook.com"]{background:var(--gold);color:#090d15!important;padding:9px 13px;border-radius:3px;font-weight:800}
-@media(max-width:700px){.facebook-top{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;background:var(--gold);color:#090d15;text-decoration:none;font-size:11px;font-weight:800;padding:9px 11px;border-radius:3px;margin-left:auto;margin-right:10px}.menu-toggle{flex:0 0 auto}}
+
+/* Facebook link visible on desktop and mobile */
+.facebook-top{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;background:var(--gold);color:#090d15!important;text-decoration:none;font-size:12px;font-weight:800;padding:10px 13px;border-radius:3px;margin-left:14px}
+.facebook-top:hover{background:#e0c58e;transform:translateY(-1px)}
+@media(max-width:900px){.facebook-top{font-size:11px;padding:9px 11px;margin-left:auto;margin-right:10px}}
