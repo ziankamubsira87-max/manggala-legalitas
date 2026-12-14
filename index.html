@@ -26,7 +26,11 @@
     @media(max-width:900px){.links{gap:14px}.links a{font-size:11px}.hero-grid{gap:30px}.about-grid{gap:35px}}
     @media(max-width:720px){.container{width:min(100% - 32px,560px)}.topline .container{justify-content:center}.nav{height:68px}.menu{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;padding:18px 24px 24px;box-shadow:0 18px 25px rgba(0,0,0,.08);flex-direction:column;align-items:stretch}.links.open{display:flex}.links a{font-size:13px;padding:8px}.nav>.btn{display:none}.hero{padding:70px 0 62px}.hero-grid{grid-template-columns:1fr;gap:35px}.hero-card{max-width:480px}.trust-grid{grid-template-columns:repeat(2,1fr);gap:18px 8px}.trust-item{justify-content:flex-start;font-size:10px}.trust-icon{flex:0 0 32px}.services{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr}.about-panel{order:2}.about-copy h2{font-size:34px}section{padding:65px 0}.cta-inner{display:block}.cta-inner .btn{margin-top:24px}.footer-grid{grid-template-columns:1fr 1fr;gap:28px}.footer-grid>div:first-child{grid-column:1/-1}}
     .links{color:#e8e2d7}.links a{color:#e8e2d7}.links.open{background:#0d1420;border-top:1px solid rgba(200,168,107,.25)}.brand-logo{filter:drop-shadow(0 2px 8px rgba(0,0,0,.25))}@media(max-width:720px){.brand-logo{width:170px;height:62px}.footer .brand-logo{width:190px;height:82px}}@media(max-width:460px){.services{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero h1{font-size:43px}.hero-card{padding:24px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.wa-float{right:13px;bottom:13px}}
-  </style>
+  
+.facebook-top{display:none}
+.links a[href^="https://www.facebook.com"]{background:var(--gold);color:#090d15!important;padding:9px 13px;border-radius:3px;font-weight:800}
+@media(max-width:900px){.facebook-top{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;background:var(--gold);color:#090d15;text-decoration:none;font-size:11px;font-weight:800;padding:9px 11px;border-radius:3px;margin-left:auto;margin-right:10px}.menu{flex:0 0 auto}}
+</style>
 </head>
 <body>
   <div class="topline"><div class="container"><span>Pendampingan legalitas usaha di seluruh Indonesia</span><span>Konsultasi awal melalui WhatsApp</span></div></div>
@@ -35,6 +39,7 @@
       <a class="brand" href="#beranda" aria-label="Manggala Legalitas">
         <img class="brand-logo" src="brand-logo.svg" alt="MANGGALA LEGALITAS — Solusi Legalitas Bisnis Anda">
       </a>
+      <a class="facebook-top" href="https://www.facebook.com/profile.php?id=61596829386233" target="_blank" rel="noopener noreferrer" aria-label="Buka akun Facebook Manggala Legalitas">Facebook ↗</a>
       <button class="menu" type="button" aria-label="Buka menu" aria-expanded="false" onclick="const nav=document.querySelector('.links');const isOpen=nav.classList.toggle('open');this.setAttribute('aria-expanded',String(isOpen));this.setAttribute('aria-label',isOpen?'Tutup menu':'Buka menu')">☰</button>
       <nav class="links" aria-label="Navigasi utama">
         <a href="index.html">Beranda</a><a href="layanan.html">Layanan</a><a href="fitur.html">Keunggulan</a><a href="testimoni.html">Testimoni</a><a href="blog.html">Artikel</a><a href="tentang.html">Tentang Kami</a><a href="kontak.html">Kontak</a>
